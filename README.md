@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Hello%20there%20I'm%20Jimbo&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Backend%20developer%20-%20Fullstack%20developer%20%20%20%20%20%20%20%20%20%20%20&descSize=18&descAlignY=55&textBg=false"/>
 
-
+## Hello there im jimbo
+Backend developer - Fullstack developer
 
 
 <div align="center">
