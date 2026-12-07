@@ -15,6 +15,21 @@ Estudiante de Ingeniería en Sistemas y Redes Informáticas (2024), con orientac
 
 Como desarrollador full-stack con enfoque en backend, me especializo en crear sistemas robustos, bien estructurados y escalables. Disfruto transformar ideas en soluciones funcionales, optimizando el rendimiento y asegurando una arquitectura sólida en cada proyecto.
 
+
+---
+
+### Areas de especializacion
+
+**Backend:** APIs REST, lógica de negocio, autenticación y roles, y arquitectura de sistemas escalables.
+
+**Bases de datos:** Diseño de esquemas, consultas SQL, normalización y optimizacion.
+
+**Full-Stack:** De punta a punta: modelo de datos, API, interfaz y despliegue.
+
+**Frontend:** Interfaces web responsivas con enfoque en UX, como complemento.
+
+**Hardware:** Diagnóstico, mantenimiento y soporte técnico de equipos.
+
 ---
 
 ### GitHub Stats
@@ -74,19 +89,6 @@ Como desarrollador full-stack con enfoque en backend, me especializo en crear si
 
 </div>
 
----
-
-### Areas de especializacion
-
-**Backend:** APIs REST, lógica de negocio, autenticación y roles, y arquitectura de sistemas escalables.
-
-**Bases de datos:** Diseño de esquemas, consultas SQL, normalización y optimizacion.
-
-**Full-Stack:** De punta a punta: modelo de datos, API, interfaz y despliegue.
-
-**Frontend:** Interfaces web responsivas con enfoque en UX, como complemento.
-
-**Hardware:** Diagnóstico, mantenimiento y soporte técnico de equipos.
 
 
 
