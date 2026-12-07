@@ -1,6 +1,4 @@
 
-## Hello there im jimbo
-Backend developer - Fullstack developer
 
 
 <div align="center">
@@ -9,7 +7,8 @@ Backend developer - Fullstack developer
 
 </div>
 
-----
+## Hello there im jimbo
+Backend developer - Fullstack developer
 
 ### Sobre mi
 Estudiante de Ingeniería en Sistemas y Redes Informáticas (2024), con orientación al aprendizaje continuo y la exploración de nuevas tecnologías. Me impulsa la curiosidad y el uso del desarrollo de software para resolver problemas y construir soluciones reales.
@@ -29,9 +28,7 @@ Como desarrollador full-stack con enfoque en backend, me especializo en crear si
   <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796&cardType=langs" alt="Top Languages" width=42%" />
 </a>
 
-<a href="https://www.readmecodegen.com/custom-github-card-generator">
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796&cardType=streak" alt="GitHub Streak"  />
-</a>
+
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jimrobert796&theme=github_dark" alt="Profile Details" width="100%" />
 
