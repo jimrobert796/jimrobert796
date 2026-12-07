@@ -12,9 +12,36 @@ Backend developer - Fullstack developer
 ----
 
 ### Sobre mi
-Soy estudiante de Ingeniería en Sistemas y Redes Informáticas desde 2024, con una fuerte orientación hacia el aprendizaje continuo y la exploración de nuevas tecnologías. Me impulsa la curiosidad y el interés por utilizar el desarrollo de software como una herramienta clave para resolver problemas y construir soluciones reales.
+Estudiante de Ingeniería en Sistemas y Redes Informáticas (2024), con orientación al aprendizaje continuo y la exploración de nuevas tecnologías. Me impulsa la curiosidad y el uso del desarrollo de software para resolver problemas y construir soluciones reales.
 
-Como desarrollador full-stack con mayor enfoque en el área de backend, me especializo en la creación de sistemas robustos, bien estructurados y escalables. Disfruto especialmente transformar ideas en soluciones funcionales, optimizando el rendimiento y asegurando una arquitectura sólida en cada proyecto.
+Como desarrollador full-stack con enfoque en backend, me especializo en crear sistemas robustos, bien estructurados y escalables. Disfruto transformar ideas en soluciones funcionales, optimizando el rendimiento y asegurando una arquitectura sólida en cada proyecto.
+
+---
+
+### GitHub Stats
+
+<div>
+
+<a href="https://www.readmecodegen.com/custom-github-card-generator">
+  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796" alt="GitHub Stats" width="57%" />
+</a>
+<a href="https://www.readmecodegen.com/custom-github-card-generator">
+  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796&cardType=langs" alt="Top Languages" width=42%" />
+</a>
+
+<a href="https://www.readmecodegen.com/custom-github-card-generator">
+  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796&cardType=streak" alt="GitHub Streak"  />
+</a>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jimrobert796&theme=github_dark" alt="Profile Details" width="100%" />
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
+</picture>
 
 ---
 
@@ -64,32 +91,7 @@ Como desarrollador full-stack con mayor enfoque en el área de backend, me espec
 
 **Hardware:** Diagnóstico, mantenimiento y soporte técnico de equipos.
 
----
 
-### GitHub Stats
-
-<div>
-
-<a href="https://www.readmecodegen.com/custom-github-card-generator">
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796" alt="GitHub Stats" width="57%" />
-</a>
-<a href="https://www.readmecodegen.com/custom-github-card-generator">
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796&cardType=langs" alt="Top Languages" width=42%" />
-</a>
-
-<a href="https://www.readmecodegen.com/custom-github-card-generator">
-  <img src="https://www.readmecodegen.com/api/github-stats/svg?username=jimrobert796&cardType=streak" alt="GitHub Streak" width="100%" />
-</a>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jimrobert796&theme=github_dark" alt="Profile Details" width="100%" />
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
 
 ---
 
